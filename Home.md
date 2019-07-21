@@ -1,0 +1,3 @@
+Welcome to the goggleitfrogram wiki!*
+
+Wikipedia Adah Situs informasi Terbesar Dunia Bayak Ilmu yang Terkandung Di dalam nya Mungkin Anda jgk Salah Satu Deplover atau Pengembang Atau Commerce Situs Wikipedia Silahkan Share Pengalaman anda Tentang Wikipedia.Org Sebagai Bukti Bahwa anda Jugak Menyukai Wikipedia.... 
